@@ -1,2 +1,3 @@
-# vsemkod-mobile
-VsemKod Mobile — Android-приложение
+# VsemKod Mobile
+
+Android-приложение. APK-файлы публикуются в разделе [Releases](../../releases).
